@@ -1,0 +1,8 @@
+#pragma once
+
+#define IDD_ROUTE_DIALOG 101
+
+#define IDC_ROUTE_NOTE 1001
+#define IDC_ROUTE_LISTEN 1002
+#define IDC_ROUTE_HOST 1003
+#define IDC_ROUTE_TARGET 1004

@@ -1,0 +1,18 @@
+# 构建输出目录
+/build/
+/bin/
+
+# CMake / Visual Studio 生成文件
+CMakeCache.txt
+CMakeFiles/
+*.user
+*.suo
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# 其他
+*.log
+*.tmp

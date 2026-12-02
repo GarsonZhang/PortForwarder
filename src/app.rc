@@ -1,0 +1,27 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+1 24 "app.manifest"
+
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+
+IDD_ROUTE_DIALOG DIALOGEX 0, 0, 292, 176
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "端口映射"
+FONT 9, "Microsoft YaHei UI", 400, 0, 0x86
+BEGIN
+    LTEXT           "备注", -1, 16, 18, 52, 10
+    EDITTEXT        IDC_ROUTE_NOTE, 76, 16, 198, 14, ES_AUTOHSCROLL
+    LTEXT           "监听端口", -1, 16, 44, 52, 10
+    EDITTEXT        IDC_ROUTE_LISTEN, 76, 42, 70, 14, ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "1 - 65535", -1, 154, 44, 60, 10
+    LTEXT           "目标地址", -1, 16, 70, 52, 10
+    EDITTEXT        IDC_ROUTE_HOST, 76, 68, 198, 14, ES_AUTOHSCROLL
+    LTEXT           "目标端口", -1, 16, 96, 52, 10
+    EDITTEXT        IDC_ROUTE_TARGET, 76, 94, 70, 14, ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "1 - 65535", -1, 154, 96, 60, 10
+    LTEXT           "目标地址可填 IPv4 或主机名，默认 127.0.0.1。", -1, 16, 120, 260, 10
+    DEFPUSHBUTTON   "保存", IDOK, 154, 146, 56, 20
+    PUSHBUTTON      "取消", IDCANCEL, 218, 146, 56, 20
+END

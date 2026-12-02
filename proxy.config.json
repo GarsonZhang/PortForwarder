@@ -1,0 +1,11 @@
+{
+  "bind": "0.0.0.0",
+  "allow": [],
+  "quiet": false,
+  "autoStart": true,
+  "routes": [
+    { "listen": 17899, "targetHost": "127.0.0.1", "targetPort": 53683, "note": "deepseek" },
+    { "listen": 17898, "targetHost": "127.0.0.1", "targetPort": 1445, "note": "glm" },
+    { "listen": 17897, "targetHost": "127.0.0.1", "targetPort": 7136, "note": "claude" }
+  ]
+}
